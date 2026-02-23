@@ -1,0 +1,33 @@
+nhl_id,abbrev,full_name,conference,division
+35,wpj,Winnipeg Jets,W,C
+24,wsh,Washington Capitals,E,M
+38,vgk,Vegas Golden Knights,W,P
+5,tor,Toronto Maple Leafs,E,A
+15,dal,Dallas Stars,W,C
+14,lak,Los Angeles Kings,W,P
+31,tbl,Tampa Bay Lightning,E,A
+27,col,Colorado Avalanche,W,C
+25,edm,Edmonton Oilers,W,P
+26,car,Carolina Hurricanes,E,M
+33,fla,Florida Panthers,E,A
+30,ott,Ottawa Senators,E,A
+37,min,Minnesota Wild,W,C
+18,stl,St. Louis Blues,W,C
+21,cgy,Calgary Flames,W,P
+23,njd,New Jersey Devils,E,M
+1,mtl,Montréal Canadiens,E,A
+20,van,Vancouver Canucks,W,P
+40,uta,Utah Hockey Club,W,C
+36,cbj,Columbus Blue Jackets,E,M
+12,det,Detroit Red Wings,E,A
+10,nyr,New York Rangers,E,M
+22,nyi,New York Islanders,E,M
+17,pit,Pittsburgh Penguins,E,M
+32,ana,Anaheim Ducks,W,P
+19,buf,Buffalo Sabres,E,A
+39,sea,Seattle Kraken,W,P
+6,bos,Boston Bruins,E,A
+16,phi,Philadelphia Flyers,E,M
+34,nsh,Nashville Predators,W,C
+11,chi,Chicago Blackhawks,W,C
+29,sjs,San Jose Sharks,W,P

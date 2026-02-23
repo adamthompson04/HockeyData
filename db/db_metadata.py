@@ -1,0 +1,38 @@
+# NHL team abbrev/name in 2024/25 season
+nhl_teams_by_abbrev = {
+   'wpj': 'jets',
+   'wsh': 'capitals',
+   'vgk': 'goldenknights',
+   'tor': 'mapleleafs',
+   'dal': 'stars',
+   'lak': 'kings',
+   'tbl': 'lightning',
+   'col': 'avalanche',
+   'edm': 'oilers',
+   'car': 'hurricanes',
+   'fla': 'panthers',
+   'ott': 'senators',
+   'min': 'wild',
+   'stl': 'blues',
+   'cgy': 'flames',
+   'njd': 'devils',
+   'mtl': 'canadiens',
+   'van': 'canucks',
+   'uta': 'utah',
+   'cbj': 'bluejackets',
+   'det': 'redwings',
+   'nyr': 'rangers',
+   'nyi': 'islanders',
+   'pit': 'penguins',
+   'ana': 'ducks',
+   'buf': 'sabres',
+   'sea': 'kraken',
+   'bos': 'bruins',
+   'phi': 'flyers',
+   'nsh': 'predators',
+   'chi': 'blackhawks',
+   'sjs': 'sharks',
+}
+
+# NHL team name/abbrev in 2024/25 season
+nhl_teams_by_name = { name: abbrev for abbrev, name in nhl_teams_by_abbrev.items() }
